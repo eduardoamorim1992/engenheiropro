@@ -12,4 +12,8 @@ Para instalar em um celular, abra a versão publicada via HTTPS. Se você hosped
 
 Cada navegador mantém seu próprio progresso. Para transferi-lo entre dispositivos, use **Exportar backup** e **Importar backup**. A correção usa regras locais. Questões numéricas e polinomiais aceitam expressões equivalentes. As explicações em texto livre são verificadas apenas quando a questão tem regras de interpretação específicas.
 
+## Hospedar na Vercel
+
+Em **New Project**, importe o repositório `eduardoamorim1992/engenheiropro` e mantenha a raiz do repositório como **Root Directory**. O arquivo `vercel.json` configura a publicação estática da pasta `dist`, com a etapa de build desativada. Clique em **Deploy** e abra o endereço HTTPS gerado para usar ou instalar o PWA.
+
 A data de prova inicial de Engenharia Econômica é **04/12/2026**. Para usar o conteúdo oficial da prova, selecione os temas cobrados na agenda. As aulas e os exercícios foram escritos para este aplicativo.
